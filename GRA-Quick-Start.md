@@ -3,6 +3,7 @@ Before using our algorithm, you need to open or create a graph. After that, the 
 First, our algorithm needs the result of Modularity Algorithm. Follow the instruction in the pictures.
 [[https://github.com/packagewjx/gephi/blob/gra/assets/step2.png|alt=step2]]
 After a while, it should stop and pop up an `HTML Report` window.
+
 Choose 'Fruchterman Reingold' from the drop-down list of Layout, located at the left-bottom corner. And you should see this.
 [[https://github.com/packagewjx/gephi/blob/gra/assets/step3.png|alt=step3]]
 
