@@ -1,10 +1,10 @@
 Before using our algorithm, you need to open or create a graph. After that, the main GUI should like this.
-[[https://github.com/packagewjx/gehi/blob/gra/assets/step1.png|alt=step1]]
+[[https://github.com/packagewjx/gephi/blob/gra/assets/step1.png|alt=step1]]
 First, our algorithm needs the result of Modularity Algorithm. Follow the instruction in the pictures.
-[[https://github.com/packagewjx/gehi/blob/gra/assets/step2.png|alt=step2]]
+[[https://github.com/packagewjx/gephi/blob/gra/assets/step2.png|alt=step2]]
 After a while, it should stop and pop up an `HTML Report` window.
 Choose 'Fruchterman Reingold' from the drop-down list of Layout, located at the left-bottom corner. And you should see this.
-[[https://github.com/packagewjx/gehi/blob/gra/assets/step3.png|alt=step3]]
+[[https://github.com/packagewjx/gephi/blob/gra/assets/step3.png|alt=step3]]
 
 Click Run to start the algorithm. GRA should be enabled when the Community Detection option is on.
 
